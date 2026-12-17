@@ -20,8 +20,8 @@ void update(int pos, int val) {
     }
 }
 
-int get(int pos) {
-    int res = 0;
+ll get(int pos) {
+    ll res = 0;
     while(pos) {
         res += BIT[pos];
         pos -= pos & -pos;
@@ -52,8 +52,7 @@ int main() {
     }
     
     for(int i = 1; i <= q; i++) {
-        int l, r;
-        cin >> l >> r;
+        int l, r; cin >> l >> r;
         qr[r].push_back({l, r, i});
     }
 
