@@ -1,7 +1,7 @@
 ll binpow(ll a, ll b, ll m) {
     ll res = 1 % m;
     a = (a % m + m) % m;
-    while (b > 0) {
+    while (b) {
         if (b & 1) res = (res * a) % m;
         a = (a * a) % m;
         b >>= 1;
@@ -12,7 +12,7 @@ ll binpow(ll a, ll b, ll m) {
 ll mul(ll a, ll b, ll m) {
     ll res = 0;
     a = (a % m + m) % m;
-    while (b > 0) {
+    while (b) {
         if (b & 1) res = (res + a) % m;
         a = (a + a) % m;
         b >>= 1;
